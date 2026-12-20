@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "fastplace",
+  "version": "${version}",
+  "name": "Fast Place",
+  "description": "Hold the place button with a block in hand to place blocks every tick instead of every 4 ticks.",
+  "authors": ["SubToFeralsloth11"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["fastplace.mixins.json"],
+  "depends": { "fabricloader": ">=0.19", "minecraft": "${range}" }
+}
